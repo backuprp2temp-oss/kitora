@@ -28,8 +28,9 @@ const server = http.createServer(async (req, res) => {
     return
   }
 
+  const transform = target !== LANDING
   if (req.method === 'HEAD') {
-    const prepared = await prepareFile(target).catch(() => null)
+    const prepared = await prepareFile(target, { transform }).catch(() => null)
     if (!prepared) {
       res.writeHead(500)
       res.end()
@@ -41,7 +42,7 @@ const server = http.createServer(async (req, res) => {
   }
 
   try {
-    const { buf, headers } = await prepareFile(target)
+    const { buf, headers } = await prepareFile(target, { transform })
     res.writeHead(200, headers)
     res.end(buf)
   } catch (e) {

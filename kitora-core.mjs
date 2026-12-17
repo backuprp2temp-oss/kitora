@@ -133,14 +133,16 @@ export function redirectFor(pathname, search = '') {
 
 // Build a response buffer for a resolved file, applying the serve-time
 // interface and exact-length metadata scrub.
-export async function prepareFile(target) {
+export async function prepareFile(target, { transform = true } = {}) {
   const ext = path.extname(target).toLowerCase()
   const headers = {
     'Content-Type': TYPES[ext] || 'application/octet-stream',
     'Cache-Control': 'no-store',
   }
   let buf = await fs.readFile(target)
-  if (ext === '.html' || ext === '.txt') buf = scrub(buf)
-  if (ext === '.html') buf = injectInterface(buf)
+  if (transform) {
+    if (ext === '.html' || ext === '.txt') buf = scrub(buf)
+    if (ext === '.html') buf = injectInterface(buf)
+  }
   return { buf, headers }
 }
