@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "proxy": {
+    "entrypoint": "proxy.js",
+    "matcher": [
+      "/((?!assets/).*)"
+    ]
+  },
+  "functions": {
+    "proxy.js": {
+      "includeFiles": "mirror/**"
+    }
+  }
+}

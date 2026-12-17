@@ -2,6 +2,7 @@
 .taste-skill/
 shots/
 node_modules/
+.vercel/
 *.log
 Thumbs.db
 desktop.ini
