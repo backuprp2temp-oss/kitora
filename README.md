@@ -3,10 +3,7 @@
 A self-contained, offline tools site: 551 browser tools for PDFs, images,
 video, audio, data, code and text, all running on the user's device. The
 landing page is authored directly; the tool catalogue is a captured Next.js app
-re-skinned at serve time so every page shares one design system. The site
-presents itself as an independent project: the original author's name, handle,
-contact address, support links and sponsor placements have been removed or
-hidden, and all icons and social-preview images carry the Kitora name.
+re-skinned at serve time so every page shares one design system.
 
 ## Run
 
