@@ -1,0 +1,44 @@
+# Local tooling and scratch output
+.taste-skill/
+shots/
+node_modules/
+*.log
+Thumbs.db
+desktop.ini
+
+# Historical capture/rebrand tooling kept locally; not part of the shipped site.
+apply-design.mjs
+assets.json
+check-routes.mjs
+crawl-rsc.mjs
+crawl.mjs
+fix-badge-css.mjs
+fix-js-brand-length.mjs
+fix-shortcut.mjs
+fix-support-label.mjs
+make_og.py
+missing-routes.json
+patch-email.mjs
+rebrand.mjs
+rebuild.mjs
+remove-badge.mjs
+remove-texts.mjs
+routes-extra.json
+routes.json
+
+# Unused design-exploration assets kept locally; not part of the shipped site.
+assets/backgrounds/
+assets/components/
+assets/diagrams/
+assets/effects/
+assets/icons/
+assets/layout/
+assets/moments/
+assets/motion/
+assets/objects/
+assets/photos/
+assets/scenes/
+assets/ui/
+assets/starter.html
+assets/system.css
+assets/system.js

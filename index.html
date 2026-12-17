@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kitora — 551 browser tools. Done on your device.</title>
+<meta name="description" content="Kitora is a free library of 551 browser tools for PDFs, images, data and code. Everything runs on your device: no uploads, no account, no limits.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kitora — 551 browser tools. Done on your device.">
+<meta property="og:description" content="A free library of 551 browser tools. Everything runs on your device: no uploads, no account, no limits.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07080a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/SchibstedGrotesk-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/DMMono-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/kitora-ui.css">
+<link rel="stylesheet" href="assets/kitora.css">
+<script src="assets/tools-index.js" defer></script>
+<script src="assets/kitora-ui.js" defer></script>
+<script src="assets/landing.js" defer></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></symbol>
+  <symbol id="i-search" viewBox="0 0 20 20"><circle cx="9" cy="9" r="5.5"/><path d="m13.2 13.2 3.3 3.3"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="kt-brand" href="#top" aria-label="Kitora home">
+      <svg class="kt-brand__mark" viewBox="0 0 32 32" aria-hidden="true"><rect class="kt-mark-tile" x="1" y="1" width="30" height="30" rx="8"/><path class="kt-mark-k" d="M10.5 8.5v15M21.5 8.5 11.4 16l10.1 7.5"/><circle class="kt-mark-dot" cx="23.7" cy="22.9" r="2.3"/></svg>
+      <span class="kt-brand__name">Kitora</span>
+    </a>
+    <nav class="nav__links" id="nav-links" aria-label="Main">
+      <a href="#library">Library</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#categories">Categories</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="nav__search" type="button" data-focus-search aria-label="Search all tools">
+        <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg><span>Search</span><kbd>⌘K</kbd>
+      </button>
+      <a class="btn btn--primary btn--sm" href="/tools/">Open library <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <button class="nav__burger" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="wrap hero__inner">
+      <h1 class="hero__title" id="hero-title">Every file job.<br><span>Done on your device.</span></h1>
+      <div class="hero__leadrow">
+        <p class="hero__lead">551 focused tools for PDFs, images, data and code, all running inside your browser. No account, no upload, no limits.</p>
+        <p class="hero__aside"><i class="live-dot" aria-hidden="true"></i><span><strong>On-device by default.</strong><br>Your files stay on your computer.</span></p>
+      </div>
+
+      <div class="search" data-search role="search">
+        <div class="search__box">
+          <svg class="search__ico" aria-hidden="true"><use href="#i-search"/></svg>
+          <input class="search__input" type="text" inputmode="search" placeholder="Search 551 tools — try “compress image”" aria-label="Search all 551 tools" role="combobox" aria-expanded="false" aria-controls="tool-results" aria-autocomplete="list" autocomplete="off" spellcheck="false" data-search-input>
+          <kbd class="search__kbd">⌘K</kbd>
+        </div>
+        <div class="search__panel" data-search-panel hidden>
+          <div class="search__label" data-search-label>Popular right now</div>
+          <div class="search__list" id="tool-results" role="listbox" aria-label="Tools" data-search-list></div>
+        </div>
+      </div>
+
+      <div class="hero__quick">
+        <span class="hero__quick-label">Try</span>
+        <a href="/tools/image-compress/">Compress an image</a>
+        <a href="/tools/pdf-merge/">Merge a PDF</a>
+        <a href="/tools/json-formatter/">Format JSON</a>
+        <a href="/tools/qr-generator/">Make a QR code</a>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <dl class="stats" aria-label="Kitora at a glance">
+        <div class="stats__cell"><dt>Tools in the library</dt><dd>551</dd></div>
+        <div class="stats__cell"><dt>Focused categories</dt><dd>12</dd></div>
+        <div class="stats__cell"><dt>Bytes uploaded</dt><dd>0</dd></div>
+        <div class="stats__cell"><dt>Free, with no account</dt><dd>100%</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="library-title">Start with a job<br>people do every day.</h2>
+        <p>Eight tools that cover the most common file tasks. Each one opens in the same tab and finishes in seconds.</p>
+      </div>
+      <ol class="feature-list">
+        <li><a class="feature" href="/tools/image-compress/">
+          <span class="feature__num">01</span>
+          <span class="feature__body"><span class="feature__top"><strong>Image Compressor</strong><em>Images</em></span><span class="feature__desc">Make images smaller with a live quality preview.</span></span>
+          <svg class="ico feature__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a></li>
+        <li><a class="feature" href="/tools/pdf-merge/">
+          <span class="feature__num">02</span>
+          <span class="feature__body"><span class="feature__top"><strong>Merge PDF</strong><em>PDF</em></span><span class="feature__desc">Combine several PDFs into one, in the order you choose.</span></span>
+          <svg class="ico feature__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a></li>
+        <li><a class="feature" href="/tools/json-formatter/">
+          <span class="feature__num">03</span>
+          <span class="feature__body"><span class="feature__top"><strong>JSON Formatter</strong><em>Data</em></span><span class="feature__desc">Beautify or minify JSON with your indentation.</span></span>
+          <svg class="ico feature__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a></li>
+        <li><a class="feature" href="/tools/qr-generator/">
+          <span class="feature__num">04</span>
+          <span class="feature__body"><span class="feature__top"><strong>QR Code Generator</strong><em>Utilities</em></span><span class="feature__desc">Links, text, Wi-Fi and contacts, as PNG or SVG.</span></span>
+          <svg class="ico feature__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a></li>
+        <li><a class="feature" href="/tools/photo-editor/">
+          <span class="feature__num">05</span>
+          <span class="feature__body"><span class="feature__top"><strong>Photo Editor</strong><em>Images</em></span><span class="feature__desc">Crop, adjust, filter, annotate and layer photos.</span></span>
+          <svg class="ico feature__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a></li>
+        <li><a class="feature" href="/tools/word-counter/">
+          <span class="feature__num">06</span>
+          <span class="feature__body"><span class="feature__top"><strong>Word Counter</strong><em>Text</em></span><span class="feature__desc">Count words, characters and sentences as you type or paste.</span></span>
+          <svg class="ico feature__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a></li>
+        <li><a class="feature" href="/tools/password-generator/">
+          <span class="feature__num">07</span>
+          <span class="feature__body"><span class="feature__top"><strong>Password Generator</strong><em>Security</em></span><span class="feature__desc">Strong random passwords with an entropy estimate.</span></span>
+          <svg class="ico feature__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a></li>
+        <li><a class="feature" href="/tools/regex-tester/">
+          <span class="feature__num">08</span>
+          <span class="feature__body"><span class="feature__top"><strong>Regex Tester</strong><em>Developer</em></span><span class="feature__desc">Live matching, capture groups and replace.</span></span>
+          <svg class="ico feature__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a></li>
+      </ol>
+      <p class="sec-foot"><a class="textlink" href="/tools/">Browse all 551 tools <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+    </div>
+  </section>
+
+  <section class="section band" id="privacy" aria-labelledby="privacy-title">
+    <div class="wrap privacy">
+      <div class="privacy__copy">
+        <h2 id="privacy-title">Your files never<br>make the trip.</h2>
+        <p>Kitora doesn't upload, store or queue your work. Each tool is a small program that loads in the tab and does the job on hardware you already own.</p>
+        <p>That is why a 40&nbsp;MB scan, a signed contract or a spreadsheet of customer records can be handled here without a second thought.</p>
+        <a class="textlink" href="/privacy/">Read the privacy notes <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="privacy__detail">
+        <ol class="steps">
+          <li>
+            <span class="steps__n">01</span>
+            <div><h3>Open a file</h3><p>Pick a file from your device, paste text, or drop it onto the tool.</p></div>
+          </li>
+          <li>
+            <span class="steps__n">02</span>
+            <div><h3>Your browser does the work</h3><p>Canvas, WebAssembly and Web Workers process the file locally in the tab.</p></div>
+          </li>
+          <li>
+            <span class="steps__n">03</span>
+            <div><h3>Save the result</h3><p>The finished file comes back as a normal download. Nothing is sent to a server.</p></div>
+          </li>
+        </ol>
+        <dl class="ledger">
+          <div><dt>File contents uploaded</dt><dd>0 bytes</dd></div>
+          <div><dt>Account details needed</dt><dd>None</dd></div>
+          <div><dt>Limits or watermarks</dt><dd>None</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="categories" aria-labelledby="categories-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="categories-title">Twelve shelves.<br>One library.</h2>
+        <p>From a quick unit conversion to a long PDF edit, pick the shelf that matches the job.</p>
+      </div>
+      <div class="cat-index">
+        <a class="cat-row" href="/images/">
+          <span class="cat-row__num">01</span>
+          <span class="cat-row__main">
+            <span class="cat-row__title"><strong>Images</strong><em>100 tools</em></span>
+            <span class="cat-row__desc">Edit, convert, optimize and transform images locally.</span>
+            <span class="cat-row__samples">Photo Editor · Screenshot Studio · Image Compressor</span>
+          </span>
+          <svg class="ico cat-row__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-row" href="/pdf/">
+          <span class="cat-row__num">02</span>
+          <span class="cat-row__main">
+            <span class="cat-row__title"><strong>PDF</strong><em>64 tools</em></span>
+            <span class="cat-row__desc">Work with PDFs privately. Merge, split, organize, sign and convert.</span>
+            <span class="cat-row__samples">Images to PDF · PDF Editor · PDF Studio</span>
+          </span>
+          <svg class="ico cat-row__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-row" href="/data/">
+          <span class="cat-row__num">03</span>
+          <span class="cat-row__main">
+            <span class="cat-row__title"><strong>Data</strong><em>38 tools</em></span>
+            <span class="cat-row__desc">Explore, clean, chart and convert CSV and JSON.</span>
+            <span class="cat-row__samples">CSV Studio · JSON Studio · CSV Analyzer</span>
+          </span>
+          <svg class="ico cat-row__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-row" href="/developer/">
+          <span class="cat-row__num">04</span>
+          <span class="cat-row__main">
+            <span class="cat-row__title"><strong>Developer</strong><em>134 tools</em></span>
+            <span class="cat-row__desc">Formatters, encoders, decoders, generators and references.</span>
+            <span class="cat-row__samples">Regex Tester · Regex Patterns · Diff Checker</span>
+          </span>
+          <svg class="ico cat-row__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-row" href="/text/">
+          <span class="cat-row__num">05</span>
+          <span class="cat-row__main">
+            <span class="cat-row__title"><strong>Text</strong><em>69 tools</em></span>
+            <span class="cat-row__desc">Write, clean, count and transform text.</span>
+            <span class="cat-row__samples">Markdown Editor · Markdown Preview · LaTeX Editor</span>
+          </span>
+          <svg class="ico cat-row__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-row" href="/design/">
+          <span class="cat-row__num">06</span>
+          <span class="cat-row__main">
+            <span class="cat-row__title"><strong>Design</strong><em>45 tools</em></span>
+            <span class="cat-row__desc">Color, gradients, CSS, SVG and typography.</span>
+            <span class="cat-row__samples">Color Picker · Palette Generator · Gradient Generator</span>
+          </span>
+          <svg class="ico cat-row__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-row" href="/files/">
+          <span class="cat-row__num">07</span>
+          <span class="cat-row__main">
+            <span class="cat-row__title"><strong>Files</strong><em>17 tools</em></span>
+            <span class="cat-row__desc">Inspect, archive, rename, compare and analyze files.</span>
+            <span class="cat-row__samples">Batch Image Processor · File Inspector · ZIP Extractor</span>
+          </span>
+          <svg class="ico cat-row__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-row" href="/utilities/">
+          <span class="cat-row__num">08</span>
+          <span class="cat-row__main">
+            <span class="cat-row__title"><strong>Utilities</strong><em>91 tools</em></span>
+            <span class="cat-row__desc">Unit converters and everyday calculators.</span>
+            <span class="cat-row__samples">Unix Timestamp · Aspect Ratio Calculator · Scientific Calculator Pro</span>
+          </span>
+          <svg class="ico cat-row__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-row" href="/business/">
+          <span class="cat-row__num">09</span>
+          <span class="cat-row__main">
+            <span class="cat-row__title"><strong>Business</strong><em>32 tools</em></span>
+            <span class="cat-row__desc">Invoices, receipts, quotes and the numbers behind a business.</span>
+            <span class="cat-row__samples">Invoice Generator · Receipt Generator · Quote / Estimate Generator</span>
+          </span>
+          <svg class="ico cat-row__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-row" href="/social/">
+          <span class="cat-row__num">10</span>
+          <span class="cat-row__main">
+            <span class="cat-row__title"><strong>Social</strong><em>33 tools</em></span>
+            <span class="cat-row__desc">Post images, captions, hashtags and character limits for every platform.</span>
+            <span class="cat-row__samples">Social Image Maker · Social Image Resizer · Instagram Post (1080×1080)</span>
+          </span>
+          <svg class="ico cat-row__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-row" href="/security/">
+          <span class="cat-row__num">11</span>
+          <span class="cat-row__main">
+            <span class="cat-row__title"><strong>Security</strong><em>36 tools</em></span>
+            <span class="cat-row__desc">Passwords, secrets, metadata removal and redaction.</span>
+            <span class="cat-row__samples">Password Generator · Passphrase Generator · Random String Generator</span>
+          </span>
+          <svg class="ico cat-row__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-row" href="/media/">
+          <span class="cat-row__num">12</span>
+          <span class="cat-row__main">
+            <span class="cat-row__title"><strong>Media</strong><em>41 tools</em></span>
+            <span class="cat-row__desc">Inspect and trim audio, extract video frames, make GIFs.</span>
+            <span class="cat-row__samples">Audio Inspector · Waveform Viewer · Audio Trimmer</span>
+          </span>
+          <svg class="ico cat-row__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="questions" aria-labelledby="questions-title">
+    <div class="wrap faq">
+      <div class="faq__intro">
+        <h2 id="questions-title">Questions,<br>answered plainly.</h2>
+        <p>Something not covered here? The <a href="/contact/">contact page</a> reaches a real person.</p>
+      </div>
+      <div class="faq__list">
+        <details open>
+          <summary><span>Is Kitora really free?</span><svg class="ico faq__icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="faq__answer"><p>Yes. Every one of the 551 tools is free to use, with no paid tier, no account, no watermark and no daily cap.</p></div>
+        </details>
+        <details>
+          <summary><span>Do I need to upload my files?</span><svg class="ico faq__icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="faq__answer"><p>No. Tools read files directly from your device and process them inside your browser. Your file is never sent to a server.</p></div>
+        </details>
+        <details>
+          <summary><span>Does it work offline?</span><svg class="ico faq__icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="faq__answer"><p>Yes. Once a tool has loaded in your browser, it keeps working without a network connection. The whole site is built to be self-contained and offline-capable.</p></div>
+        </details>
+        <details>
+          <summary><span>What is kept on my device?</span><svg class="ico faq__icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="faq__answer"><p>Favorites, recent activity and preferences are stored in this browser, not on a server. You can review or clear local data at any time from <a href="/settings/">Settings</a> and <a href="/privacy/">Privacy</a>.</p></div>
+        </details>
+        <details>
+          <summary><span>Why are there so many tools?</span><svg class="ico faq__icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="faq__answer"><p>Most file jobs are small variations on one another: converting, counting, formatting, resizing, merging. Keeping them together means there is one place to look for whatever the next job turns out to be.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing" aria-labelledby="closing-title">
+    <div class="wrap">
+      <div class="closing__box">
+        <div class="closing__copy">
+          <h2 id="closing-title">Ready when you are.</h2>
+          <p>551 tools, zero uploads. Open the library and finish the job in the tab you already have open.</p>
+        </div>
+        <div class="closing__actions">
+          <a class="btn btn--primary btn--lg" href="/tools/">Browse the library <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <button class="btn btn--ghost btn--lg" type="button" data-focus-search>Search tools</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="kt-brand" href="#top" aria-label="Kitora home">
+          <svg class="kt-brand__mark" viewBox="0 0 32 32" aria-hidden="true"><rect class="kt-mark-tile" x="1" y="1" width="30" height="30" rx="8"/><path class="kt-mark-k" d="M10.5 8.5v15M21.5 8.5 11.4 16l10.1 7.5"/><circle class="kt-mark-dot" cx="23.7" cy="22.9" r="2.3"/></svg>
+          <span class="kt-brand__name">Kitora</span>
+        </a>
+        <p>Browser tools for files, images, data and code. Built to run on your device.</p>
+        <span class="footer__status"><i class="live-dot" aria-hidden="true"></i>All processing stays local</span>
+      </div>
+      <nav class="footer__cols" aria-label="Footer">
+        <div>
+          <h3>Library</h3>
+          <ul>
+            <li><a href="/tools/">All tools</a></li>
+            <li><a href="/images/">Images</a></li>
+            <li><a href="/pdf/">PDF</a></li>
+            <li><a href="/developer/">Developer</a></li>
+            <li><a href="/utilities/">Utilities</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Kitora</h3>
+          <ul>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Site</h3>
+          <ul>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/terms/">Terms</a></li>
+            <li><a href="/settings/">Settings</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Kitora</span>
+      <span>No uploads. No account. No limits.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

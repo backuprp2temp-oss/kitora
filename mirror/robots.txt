@@ -1,0 +1,61 @@
+User-Agent: *
+Allow: /
+Disallow: /settings/
+Disallow: /favorites/
+Disallow: /recent/
+
+User-Agent: GPTBot
+Allow: /
+Disallow: /settings/
+Disallow: /favorites/
+Disallow: /recent/
+
+User-Agent: OAI-SearchBot
+Allow: /
+Disallow: /settings/
+Disallow: /favorites/
+Disallow: /recent/
+
+User-Agent: ChatGPT-User
+Allow: /
+Disallow: /settings/
+Disallow: /favorites/
+Disallow: /recent/
+
+User-Agent: ClaudeBot
+Allow: /
+Disallow: /settings/
+Disallow: /favorites/
+Disallow: /recent/
+
+User-Agent: Claude-SearchBot
+Allow: /
+Disallow: /settings/
+Disallow: /favorites/
+Disallow: /recent/
+
+User-Agent: PerplexityBot
+Allow: /
+Disallow: /settings/
+Disallow: /favorites/
+Disallow: /recent/
+
+User-Agent: Google-Extended
+Allow: /
+Disallow: /settings/
+Disallow: /favorites/
+Disallow: /recent/
+
+User-Agent: Applebot-Extended
+Allow: /
+Disallow: /settings/
+Disallow: /favorites/
+Disallow: /recent/
+
+User-Agent: Bingbot
+Allow: /
+Disallow: /settings/
+Disallow: /favorites/
+Disallow: /recent/
+
+Sitemap: https://kitora.site  /sitemap.xml

@@ -1,0 +1,76 @@
+# Kitora  
+
+> Kitora   (https://kitora.site  ) is a free collection of 551 online tools for PDFs, images, video and audio, design, data, code, text, files, security, business and social media. Every tool runs entirely in the web browser: files are processed on the user's own device and are never uploaded. There is no sign-up, no watermark and no usage limit.
+
+## Key facts
+- Price: free. No account or sign-up required.
+- Privacy: files and text are processed locally in the browser and never uploaded to a server.
+- Scope: 551 tools in 12 categories: PDF (merge, split, compress, unlock, protect, redact, sign, convert), images (compress, convert, resize, remove solid backgrounds, edit), video and audio (trim, convert, GIF, record), developer tools (JSON, regex, Base64, JWT, hashes), data (CSV, charts), text, design, files (ZIP, hashes), security (passwords, encryption), business documents (invoices, receipts, quotes), social media and everyday calculators.
+- Works on: any modern browser on Windows, macOS, Linux, Android and iPhone.
+- Each tool has its own page at https://kitora.site  /tools/<tool-id>/ with steps and FAQs.
+- Made by: Kitora Team, solo developer. Launched on 31 October 2026. The launch post on X (30 November 2026) passed 1 million bookmarks and 65 million views (India Today, 6 December 2026).
+- Official site: https://kitora.site  . Sites at other addresses that use the Kitora   name are not affiliated with it.
+
+## Categories
+- [Image tools](https://kitora.site  /images/): 87 tools. Edit, convert, optimize and transform images locally.
+- [PDF tools](https://kitora.site  /pdf/): 63 tools. Work with PDFs privately. Merge, split, organize, sign and convert.
+- [Data tools](https://kitora.site  /data/): 25 tools. Explore, clean, chart and convert CSV and JSON.
+- [Developer tools](https://kitora.site  /developer/): 91 tools. Formatters, encoders, decoders, generators and references.
+- [Text tools](https://kitora.site  /text/): 61 tools. Write, clean, count and transform text.
+- [Design tools](https://kitora.site  /design/): 33 tools. Color, gradients, CSS, SVG and typography.
+- [File tools](https://kitora.site  /files/): 12 tools. Inspect, archive, rename, compare and analyze files.
+- [Utilities](https://kitora.site  /utilities/): 79 tools. Unit converters and everyday calculators.
+- [Business tools](https://kitora.site  /business/): 23 tools. Invoices, receipts, quotes and the numbers behind a business.
+- [Social media tools](https://kitora.site  /social/): 17 tools. Post images, captions, hashtags and character limits for every platform.
+- [Privacy & security](https://kitora.site  /security/): 20 tools. Passwords, secrets, metadata removal and redaction.
+- [Media tools](https://kitora.site  /media/): 40 tools. Inspect and trim audio, extract video frames, make GIFs.
+
+## Most used tools
+- [Photo Editor](https://kitora.site  /tools/photo-editor/): Crop, adjust, filter, annotate and layer photos.
+- [PDF Editor](https://kitora.site  /tools/pdf-editor/): Add text, images and signatures, fill forms, organize pages and redact PDFs.
+- [Screenshot Studio](https://kitora.site  /tools/screenshot-studio/): Frame screenshots with backgrounds, shadows and annotations.
+- [Image Compressor](https://kitora.site  /tools/image-compress/): Make images smaller with a live quality preview.
+- [PDF Studio](https://kitora.site  /tools/pdf-studio/): Organize, annotate, sign and watermark, all in one workspace.
+- [Merge PDF](https://kitora.site  /tools/pdf-merge/): Combine multiple PDFs in any order.
+- [Compress PDF](https://kitora.site  /tools/pdf-compress/): Reduce PDF file size locally.
+- [Password Generator](https://kitora.site  /tools/password-generator/): Strong random passwords with entropy estimate.
+- [Invoice Generator](https://kitora.site  /tools/invoice-generator/): Professional invoices with line items, tax and discounts, saved as PDF.
+- [Image Converter](https://kitora.site  /tools/image-convert/): Convert between PNG, JPEG, WebP and AVIF.
+- [Social Image Maker](https://kitora.site  /tools/social-image-maker/): Post images for every platform, photo, background, headline.
+- [CSV Studio](https://kitora.site  /tools/csv-studio/): Explore, profile, clean, chart and export tabular data.
+- [Color Picker](https://kitora.site  /tools/color-tools/): Pick and convert HEX, RGB, HSL and HSV.
+- [Unlock PDF](https://kitora.site  /tools/pdf-unlock/): Remove a PDF’s password or printing/copying restrictions.
+- [QR Code Generator](https://kitora.site  /tools/qr-generator/): Links, text, Wi-Fi, contacts and more, PNG or SVG.
+- [Receipt Generator](https://kitora.site  /tools/receipt-generator/): Payment receipts as printable PDFs.
+- [File Inspector](https://kitora.site  /tools/file-inspector/): Type, signature, metadata and hex for any file.
+- [Markdown Editor](https://kitora.site  /tools/markdown-editor/): Write Markdown with a live, sanitized preview.
+- [Gradient Generator](https://kitora.site  /tools/gradient-generator/): Linear, radial and conic CSS gradients.
+- [Regex Tester](https://kitora.site  /tools/regex-tester/): Live matching, capture groups and replace.
+
+## All tools
+- [All 551 tools, by category, with FAQs and comparisons](https://kitora.site  /tools/)
+- [All 551 tools with one-line descriptions](https://kitora.site  /llms-full.txt)
+
+## Contact
+- Made by Kitora Team. X: [@kitora_hq](https://x.com/Kitora XJ). LinkedIn: [Kitora Team](https://www.linkedin.com/in/kitora_hq). Email: support@kitoraproject.dev.
+- [Contact page](https://kitora.site  /contact/): bug reports, tool requests and feedback.
+
+## In the press
+- [India Today, 6 December 2026: VIT grad uses AI to build free tools website for students](https://www.indiatoday.in/technology/news/story/vit-grad-uses-ai-to-build-free-tools-website-for-students-turns-side-hustle-into-a-money-minting-machine-3055240-2026-12-06)
+- [NDTV Profit, December 2026: What Is Kitora  ? New Free Website Puts 500+ Free Tools for Editing and Converting Files In One Place](https://www.ndtvprofit.com/trending/what-is-kitora  -new-free-website-puts-500-free-tools-for-editing-and-converting-files-in-one-place-12416306)
+
+## Blog
+- [iLovePDF Alternative: Free PDF Tools, No Upload](https://kitora.site  /blog/ilovepdf-alternative/): Kitora   merges, compresses, splits, edits and converts PDFs in your browser, so your files never leave your device. Free, with no sign-up and no limits.
+- [Smallpdf Alternative: PDF Tools That Stay on Your Device](https://kitora.site  /blog/smallpdf-alternative/): Compress, merge, edit, sign and convert PDFs free in your browser with Kitora  . Your files are never uploaded, and there’s no sign-up or download limit.
+- [TinyPNG Alternative: Compress Images Without Uploading](https://kitora.site  /blog/tinypng-alternative/): Compress JPG, PNG, WebP and AVIF images in your browser with Kitora  . No upload, no 5 MB cap, no 20-image limit, and a live before-and-after preview.
+- [iLoveIMG Alternative: Edit Images in Your Browser](https://kitora.site  /blog/iloveimg-alternative/): Resize, crop, compress, convert and edit images free with Kitora  . Everything runs in your browser, so your photos are never uploaded. No sign-up.
+- [CloudConvert Alternative: Convert Files Without Uploading](https://kitora.site  /blog/cloudconvert-alternative/): Convert video, audio, images, documents and data in your browser with Kitora  . No upload, no daily conversion limit, no sign-up, and it’s free.
+- [Why Browser-Based Tools Keep Your Files Private](https://kitora.site  /blog/browser-tools-keep-files-private/): How Kitora   processes PDFs, images and videos inside your browser without uploading them, and how to check for yourself that nothing leaves your device.
+- [Which Kitora   Is the Real One? The Official Site](https://kitora.site  /blog/official-kitora  -site/): The official Kitora   website is kitora.site  , made by Kitora Team. How to make sure you’re on the real site, and why it matters for your files.
+- [How to Merge PDF Files Without Uploading Them](https://kitora.site  /blog/merge-pdf-without-uploading/): Combine PDFs into one file in your browser, in any order, keeping only the pages you need. Free, with no sign-up, and your PDFs never leave your device.
+
+## More
+- [About](https://kitora.site  /about/): who makes Kitora  , how it works and why it is free.
+- [Terms of use](https://kitora.site  /terms/): results come with no warranty; check them before relying on them.
+- [Privacy](https://kitora.site  /privacy/): how local processing works and what is (and isn't) collected.
+- [Sitemap](https://kitora.site  /sitemap.xml)
