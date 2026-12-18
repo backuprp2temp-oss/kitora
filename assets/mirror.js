@@ -288,13 +288,13 @@
       if (secs[0]) {
         secs[0].innerHTML =
           '<p>Kitora is a free library of 551 browser tools for PDFs, images, data, text and code. Every tool runs inside the browser tab, so the file you open is read from your disk, changed on your device and saved back to it.</p>' +
-          '<p>This copy is served locally at http://localhost:3000. It needs no account, has no paid plan and keeps working without a connection.</p>';
+          '<p>This copy is served at ' + location.origin + '. It needs no account, has no paid plan and keeps working without a connection.</p>';
       }
       if (secs[1]) {
         secs[1].innerHTML =
           '<h2 class="text-[26px] font-extrabold tracking-[-0.02em]">How to check a tool works on your device</h2>' +
           '<ul class="flex list-disc flex-col gap-2 ps-6">' +
-          '<li>The address bar shows <strong>localhost:3000</strong>, the copy you are using right now.</li>' +
+          '<li>The address bar shows <strong>' + location.host + '</strong>, the copy you are using right now.</li>' +
           '<li>Every tool is free, with no sign-up, no watermark and no daily limit.</li>' +
           '<li>Open your browser\u2019s developer tools, choose the Network tab, run a tool, and watch that no request carries your file.</li>' +
           '<li>The <a href="/about/">About</a> and <a href="/privacy/">Privacy</a> pages explain what is processed and what is stored in the browser.</li>' +
@@ -337,7 +337,7 @@
       acceptNode: function (n) {
         var p = n.parentElement;
         if (!p) return NodeFilter.FILTER_REJECT;
-        if (p.closest('pre, code, textarea, input, script, style, [contenteditable="true"]')) return NodeFilter.FILTER_REJECT;
+        if (p.closest('pre, code, textarea, input, script, style, [contenteditable="true"], .cm-editor, .monaco-editor')) return NodeFilter.FILTER_REJECT;
         return NodeFilter.FILTER_ACCEPT;
       }
     });
@@ -494,6 +494,70 @@
     }, true);
   }
 
+  // A few captured pages have server text that differs slightly from what
+  // their React client bundle renders (rebrand spacing and one missing
+  // punctuation mark), which logs a hydration mismatch before mirror.js can
+  // style the page. Align those text nodes while the deferred script runs,
+  // before hydration reads the DOM. Keep this limited to the affected routes
+  // so pages whose client bundle intentionally keeps its spacing are untouched.
+  function fixPrehydrationCopy() {
+    var path = location.pathname;
+    var replacers = [];
+    if (path.indexOf('/privacy') === 0) {
+      replacers.push(function (t) {
+        return t
+          .replace(/use Kitora\s+,/g, 'use Kitora,')
+          .replace(/^Kitora\s+is free, with no third-party tracking/, 'Kitora is free, with no third-party tracking');
+      });
+    } else if (path.indexOf('/settings') === 0) {
+      replacers.push(function (t) {
+        if (/^\s*Support Kitora\s*$/.test(t)) return 'Support Kitora!';
+        return t.replace(/^Kitora\s+is free, with no accounts/, 'Kitora is free, with no accounts');
+      });
+    } else if (path.indexOf('/tools/pdf-watermark-remover') === 0) {
+      replacers.push(function (t, el) {
+        if (!el || el.tagName !== 'P' || el.className.indexOf('min-w-0') === -1) return t;
+        return t.replace(/Kitora\s+’s Add Watermark/g, 'Kitora’s Add Watermark');
+      });
+    }
+    if (!replacers.length) return;
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    var n;
+    while ((n = walker.nextNode())) {
+      var p = n.parentElement;
+      if (!p || p.closest('script, style, textarea, option')) continue;
+      var t = n.nodeValue;
+      var next = t;
+      for (var i = 0; i < replacers.length; i++) next = replacers[i](next, p);
+      if (next !== t) n.nodeValue = next;
+    }
+  }
+  fixPrehydrationCopy();
+
+  // Next.js loads its hydration chunks asynchronously, so window load can fire
+  // before React has attached to the server-rendered DOM. Editing text nodes
+  // before that completes triggers a hydration mismatch, so wait until every
+  // element inside the mirrored <main> has a React fiber/props marker, with a
+  // timeout fallback for pages where hydration is unavailable.
+  function hydrated() {
+    var main = document.querySelector('main');
+    if (!main) return false;
+    var els = main.querySelectorAll('*');
+    if (!els.length) return true;
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      var tag = el.tagName;
+      if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'LINK') continue;
+      var ok = false;
+      var keys = Object.keys(el);
+      for (var k = 0; k < keys.length; k++) {
+        if (keys[k].indexOf('__reactFiber$') === 0 || keys[k].indexOf('__reactProps$') === 0) { ok = true; break; }
+      }
+      if (!ok) return false;
+    }
+    return true;
+  }
+
   function boot() {
     // Wait for hydration to finish so the topbar lives outside React's work.
     var start = function () {
@@ -510,10 +574,20 @@
         mo.observe(document.body, { childList: true, subtree: true });
       }
     };
+    var waitForHydration = function () {
+      var deadline = Date.now() + 5000;
+      (function poll() {
+        if (hydrated() || Date.now() >= deadline) {
+          requestAnimationFrame(function () { setTimeout(start, 0); });
+        } else {
+          setTimeout(poll, 50);
+        }
+      })();
+    };
     if (document.readyState === 'complete') {
-      requestAnimationFrame(function () { setTimeout(start, 0); });
+      waitForHydration();
     } else {
-      window.addEventListener('load', function () { requestAnimationFrame(function () { setTimeout(start, 0); }); });
+      window.addEventListener('load', waitForHydration);
     }
   }
 

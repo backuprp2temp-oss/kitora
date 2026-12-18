@@ -32,6 +32,12 @@ pointing at 3000.
 - `assets/mirror.css`, `assets/mirror.js` — the shared shell applied to every
   mirrored page: top bar, category menu, command palette, favicon, typography,
   color tokens, and copy cleanup.
+- `vendor/` — self-hosted runtime assets fetched on demand: PDF.js, the
+  inpainting model and the BusyTeX TeX Live engine (`vendor/busytex/`), including
+  PGF/TikZ. Large archives are split into static parts (< 35 MB each) and listed
+  in the engine manifest; nothing is fetched from a third party at runtime.
+- `sw.js` — minimal network-only service worker registered by tool pages so the
+  site installs and stays offline-ready without caching stale responses.
 - `assets/fonts/` — self-hosted Schibsted Grotesk Variable and DM Mono 400/500.
 - `server.js` — local static server with the shared Kitora serving rules.
 - `kitora-core.mjs` — shared routing, redirects, serve-time injection and
@@ -49,9 +55,10 @@ pointing at 3000.
 
 Production runs at <https://kitora-six.vercel.app/> from the `main` branch on
 GitHub. No build step is needed: Vercel installs `@vercel/functions` (used only
-by `proxy.js`), serves the landing page and `assets/` statically, and invokes
-Routing Middleware for mirrored pages, RSC payloads, `/_next/` assets and root
-metadata files. Old `/mirror/...` URLs redirect to their canonical paths.
+by `proxy.js`), serves the landing page, `assets/` and `vendor/` statically, and
+invokes Routing Middleware for mirrored pages, RSC payloads, `/_next/` assets
+and root metadata files. Old `/mirror/...` URLs redirect to their canonical
+paths.
 
 ## Important implementation note
 

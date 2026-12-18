@@ -9,7 +9,7 @@ import { next } from '@vercel/functions'
 import { findTarget, prepareFile, redirectFor } from './kitora-core.mjs'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
-const STATIC_PASSTHROUGH = new Set(['/favicon.svg', '/share.jpg'])
+const STATIC_PASSTHROUGH = new Set(['/favicon.svg', '/share.jpg', '/sw.js'])
 
 // Root files served statically by Vercel; mirrored pages are read from the
 // copy of mirror/ bundled with this function via includeFiles.
@@ -86,8 +86,15 @@ export default async function proxy(request) {
   }
 
   const isHead = request.method === 'HEAD'
+  const ext = path.extname(target).toLowerCase()
+  let cacheControl = 'no-store'
+  if (pathname.startsWith('/_next/static/')) {
+    cacheControl = 'public, max-age=31536000, immutable'
+  } else if (ext && ext !== '.html' && ext !== '.txt' && ext !== '.json') {
+    cacheControl = 'public, max-age=86400'
+  }
   try {
-    const { buf, headers } = await prepareFile(target)
+    const { buf, headers } = await prepareFile(target, { cacheControl })
     return new Response(isHead ? null : new Uint8Array(buf), { status: 200, headers })
   } catch (e) {
     return new Response(String(e), {

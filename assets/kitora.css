@@ -204,7 +204,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   color: var(--k-text);
   text-wrap: balance;
 }
-.hero__title span { color: #858d9b; }
+.hero__title span { color: var(--k-text-3); }
 .hero__leadrow {
   display: flex;
   align-items: flex-end;

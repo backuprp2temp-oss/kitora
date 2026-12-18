@@ -72,6 +72,12 @@ export const TYPES = {
   '.ttf': 'font/ttf',
   '.otf': 'font/otf',
   '.wasm': 'application/wasm',
+  '.data': 'application/octet-stream',
+  '.onnx': 'application/octet-stream',
+  '.zip': 'application/zip',
+  '.xml': 'application/xml; charset=utf-8',
+  '.map': 'application/json; charset=utf-8',
+  '.cjs': 'text/javascript; charset=utf-8',
   '.mp4': 'video/mp4',
   '.webm': 'video/webm',
   '.mp3': 'audio/mpeg',
@@ -133,11 +139,11 @@ export function redirectFor(pathname, search = '') {
 
 // Build a response buffer for a resolved file, applying the serve-time
 // interface and exact-length metadata scrub.
-export async function prepareFile(target, { transform = true } = {}) {
+export async function prepareFile(target, { transform = true, cacheControl = 'no-store' } = {}) {
   const ext = path.extname(target).toLowerCase()
   const headers = {
     'Content-Type': TYPES[ext] || 'application/octet-stream',
-    'Cache-Control': 'no-store',
+    'Cache-Control': cacheControl,
   }
   let buf = await fs.readFile(target)
   if (transform) {
